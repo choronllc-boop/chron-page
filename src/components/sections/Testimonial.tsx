@@ -16,14 +16,14 @@ export function Testimonial() {
           <figure>
             <div aria-hidden="true" className="mb-6 h-0.5 w-10 bg-accent" />
             <blockquote className="text-h3 font-medium leading-[1.35] tracking-[-0.02em] text-ink lg:text-[1.75rem]">
-              We handed Koron the check calls and the billing exceptions first, since that&rsquo;s
+              We handed Choron the check calls and the billing exceptions first, since that&rsquo;s
               where our reps lost the most time. It cleared the backlog without a new hire, and
               customers stopped waiting a day for an answer on a short-pay.
             </blockquote>
             <figcaption className="mt-8 flex items-center gap-3.5">
               <span
                 aria-hidden="true"
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-pill bg-raised text-micro font-semibold text-ink"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-raised text-micro font-semibold text-ink"
               >
                 DW
               </span>

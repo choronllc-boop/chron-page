@@ -7,13 +7,13 @@ import { cn } from "@/lib/cn";
 const cellClass =
   "flex items-center gap-3 border-t border-l border-line px-6 py-7 text-[0.875rem] text-ink-muted transition-colors duration-200 hover:bg-raised/60 hover:text-ink";
 
-/** Systems Koron syncs with — a bordered matrix, not a card grid. */
+/** Systems Choron syncs with — a bordered matrix, not a card grid. */
 export function Integrations() {
   return (
     <Section id="integrations">
       <SectionHeading
         eyebrow="Integrations"
-        title="Koron works inside the systems you already run"
+        title="Choron works inside the systems you already run"
         description="Bi-directional sync with your TMS, visibility providers, accounting and inbox. No rip-and-replace, no parallel system of record."
         align="center"
       />
@@ -34,7 +34,7 @@ export function Integrations() {
       </Reveal>
 
       <p className="mt-8 text-center text-body text-ink-muted">
-        Need something custom? Koron ships a REST API and webhooks.{" "}
+        Need something custom? Choron ships a REST API and webhooks.{" "}
         <Link
           href="/docs"
           className="text-ink underline underline-offset-4 decoration-line-strong hover:decoration-ink"

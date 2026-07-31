@@ -10,7 +10,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 export const metadata: Metadata = {
   title: "Customers",
   description:
-    "Operations teams at brokerages, 3PLs and asset carriers run intake, quoting, tracking and billing exceptions on Koron. Case studies from Ridgeline Freight, Northbay 3PL and Cordova Transport.",
+    "Operations teams at brokerages, 3PLs and asset carriers run intake, quoting, tracking and billing exceptions on Choron. Case studies from Ridgeline Freight, Northbay 3PL and Cordova Transport.",
 };
 
 const resultMetrics = [
@@ -35,13 +35,13 @@ const supportingCaseStudies = [
   {
     company: "Northbay 3PL",
     tag: "Third-party logistics · Invoice backlog",
-    body: "Northbay came to Koron with a six-week invoice backlog and two open reconciliation roles they couldn't fill. Koron matched incoming invoices to rate cons and BOL/PODs automatically, surfacing only the exceptions that needed a human decision.",
+    body: "Northbay came to Choron with a six-week invoice backlog and two open reconciliation roles they couldn't fill. Choron matched incoming invoices to rate cons and BOL/PODs automatically, surfacing only the exceptions that needed a human decision.",
     metric: { value: "6,200", label: "Invoices cleared in 90 days" },
   },
   {
     company: "Cordova Transport",
     tag: "Asset carrier · Check calls",
-    body: "As an asset carrier running its own equipment, Cordova's dispatch team was losing hours a day to routine check calls. Koron now runs the scheduled calls itself, merging ELD pings with carrier feeds and escalating only true exceptions.",
+    body: "As an asset carrier running its own equipment, Cordova's dispatch team was losing hours a day to routine check calls. Choron now runs the scheduled calls itself, merging ELD pings with carrier feeds and escalating only true exceptions.",
     metric: { value: "62%", label: "Check calls resolved without a rep" },
   },
 ] as const;
@@ -49,7 +49,7 @@ const supportingCaseStudies = [
 const quotes = [
   {
     quote:
-      "We handed Koron the check-call queue first, since that's where dispatch lost the most hours. It cleared without a new hire.",
+      "We handed Choron the check-call queue first, since that's where dispatch lost the most hours. It cleared without a new hire.",
     name: "Priya Nair",
     title: "Director of Dispatch",
     company: "Cordova Transport",
@@ -57,7 +57,7 @@ const quotes = [
   },
   {
     quote:
-      "The first short-pay dispute Koron drafted had the rate con, the BOL and the invoice line already lined up side by side. Our reps went from re-building that packet by hand to just reading it, approving it, and sending it. That's most of what changed for us this year.",
+      "The first short-pay dispute Choron drafted had the rate con, the BOL and the invoice line already lined up side by side. Our reps went from re-building that packet by hand to just reading it, approving it, and sending it. That's most of what changed for us this year.",
     name: "Marcus Odell",
     title: "VP Operations",
     company: "Ridgeline Freight",
@@ -95,10 +95,10 @@ export default function CustomersPage() {
         <Reveal>
           <Eyebrow>Customers</Eyebrow>
           <h1 className="mt-5 max-w-[16ch] text-display font-semibold text-ink">
-            Operations teams running on Koron.
+            Operations teams running on Choron.
           </h1>
           <p className="mt-5 max-w-[52ch] text-lead text-ink-muted">
-            Brokerages, 3PLs and asset carriers use Koron to run the operational workload
+            Brokerages, 3PLs and asset carriers use Choron to run the operational workload
             behind freight, with the audit trail to show exactly what changed and why.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -172,7 +172,7 @@ export default function CustomersPage() {
                 <div className="mt-6 flex items-center gap-3 pt-0">
                   <span
                     aria-hidden="true"
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-pill bg-raised text-micro font-semibold text-ink"
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-raised text-micro font-semibold text-ink"
                   >
                     {initials(q.name)}
                   </span>

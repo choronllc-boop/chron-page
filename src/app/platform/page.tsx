@@ -76,7 +76,7 @@ const deepDives: readonly DeepDive[] = [
     id: "tracking",
     eyebrow: "Track & trace",
     title: "Check calls that run themselves, until they shouldn't.",
-    body: "Koron runs scheduled check calls, ingests ELD pings and carrier portal feeds, and only escalates to a rep when a shipment is off plan. Customers see live status without a phone call.",
+    body: "Choron runs scheduled check calls, ingests ELD pings and carrier portal feeds, and only escalates to a rep when a shipment is off plan. Customers see live status without a phone call.",
     points: [
       "62% of check calls resolved without a rep",
       "ELD and carrier feed data merged into one timeline",
@@ -281,7 +281,7 @@ export default function PlatformPage() {
             The operating layer for freight execution.
           </h1>
           <p className="mt-5 max-w-[52ch] text-lead text-ink-muted">
-            Koron runs intake, quoting, tracking and billing as one connected system, with
+            Choron runs intake, quoting, tracking and billing as one connected system, with
             audit trails and human review built into every action a rep would otherwise take by
             hand.
           </p>

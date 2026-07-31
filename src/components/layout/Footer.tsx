@@ -50,7 +50,7 @@ export function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col gap-4 border-t border-night-line pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-micro text-night-muted">© 2026 Koron Systems, Inc.</p>
+          <p className="text-micro text-night-muted">© 2026 Choron Systems, Inc.</p>
           <Link
             href="/status"
             className="inline-flex items-center gap-2 text-micro text-night-muted transition-colors duration-200 hover:text-night-ink"

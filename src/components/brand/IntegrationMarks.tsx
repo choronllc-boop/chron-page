@@ -2,7 +2,7 @@ import type { ReactElement } from "react";
 import { cn } from "@/lib/cn";
 
 /**
- * Fictionalized glyphs standing in for the logistics tech stack Koron
+ * Fictionalized glyphs standing in for the logistics tech stack Choron
  * connects to. No real brand marks — each is an abstract 20px geometric
  * shape in `currentColor`, paired with the product name as HTML text.
  */

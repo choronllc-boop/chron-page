@@ -77,7 +77,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "How is our data handled?",
-    a: "Koron is SOC 2 Type II audited. Data is encrypted in transit and at rest, and Enterprise plans can specify a data residency region.",
+    a: "Choron is SOC 2 Type II audited. Data is encrypted in transit and at rest, and Enterprise plans can specify a data residency region.",
   },
   {
     q: "Do you offer a pilot?",

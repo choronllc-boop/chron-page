@@ -46,7 +46,7 @@ export function SocialProof() {
               in short-pays recovered across 14 months
             </p>
             <p className="mt-5 max-w-[58ch] text-body text-ink-muted">
-              Ridgeline moved invoice reconciliation and dispute follow-up onto Koron after a
+              Ridgeline moved invoice reconciliation and dispute follow-up onto Choron after a
               headcount freeze left aging short-pays unworked. Every mismatch is now matched
               against the rate confirmation and pursued to closure without a claims queue backing
               up.

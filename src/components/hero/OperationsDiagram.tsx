@@ -152,7 +152,7 @@ export function OperationsDiagram() {
                   y={110}
                   width={140}
                   height={40}
-                  rx={10}
+                  rx={3}
                   fill="var(--color-accent-soft)"
                   stroke="var(--color-accent)"
                   strokeWidth={1.25}
@@ -176,7 +176,7 @@ export function OperationsDiagram() {
                       y={STAGE_CY - STAGE_H / 2}
                       width={STAGE_W}
                       height={STAGE_H}
-                      rx={10}
+                      rx={3}
                       fill="var(--color-surface)"
                       stroke="var(--color-line)"
                       strokeWidth={1}

@@ -17,13 +17,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://koron.example.com"),
+  metadataBase: new URL("https://choron.example.com"),
   title: {
-    default: "Koron — AI operations for logistics",
-    template: "%s — Koron",
+    default: "Choron — AI operations for logistics",
+    template: "%s — Choron",
   },
   description:
-    "Koron runs the operational workload behind freight — order intake, quoting, track-and-trace, billing exceptions and customer response — with audit trails and human review built into every action.",
+    "Choron runs the operational workload behind freight — order intake, quoting, track-and-trace, billing exceptions and customer response — with audit trails and human review built into every action.",
 };
 
 export default function RootLayout({

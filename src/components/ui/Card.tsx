@@ -2,7 +2,7 @@ import type { ElementType, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 /**
- * The single card surface for the whole site: 20px radius, 1px hairline,
+ * The single card surface for the whole site: --radius-card, 1px hairline,
  * soft shadow, optional lift on hover. Do not hand-roll another one.
  */
 export function Card({

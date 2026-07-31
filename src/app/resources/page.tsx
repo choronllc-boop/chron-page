@@ -211,7 +211,7 @@ export default function ResourcesPage() {
         </h1>
         <p className="mt-5 max-w-[52ch] text-lead text-ink-muted">
           Playbooks, benchmarks and guides from teams running tender intake, quoting, tracking and
-          billing through Koron.
+          billing through Choron.
         </p>
 
         <ul className="mt-9 flex flex-wrap gap-2.5">

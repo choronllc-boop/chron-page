@@ -48,7 +48,7 @@ export default function DemoPage() {
       <Section spacing="default" className="border-b border-line">
         <Eyebrow>Demo</Eyebrow>
         <h1 className="mt-5 max-w-[16ch] text-display font-semibold text-ink">
-          See Koron on your own lanes.
+          See Choron on your own lanes.
         </h1>
         <p className="mt-5 max-w-[52ch] text-lead text-ink-muted">
           A working session with a solutions engineer, run against a sample of your own load and

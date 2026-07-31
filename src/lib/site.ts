@@ -1,7 +1,7 @@
 /** Single source of truth for routes + brand strings. Shared by Header, Footer and pages. */
 
 export const site = {
-  name: "Koron",
+  name: "Choron",
   tagline: "AI operations for logistics",
   ctaPrimary: { label: "Book a demo", href: "/demo" },
   ctaSecondary: { label: "See the platform", href: "/platform" },

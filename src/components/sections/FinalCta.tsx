@@ -153,7 +153,7 @@ export function FinalCta() {
           style={{ top: "25%", bottom: "16.6667%" }}
         >
           <h2 className="max-w-[290px] text-h2 font-semibold text-white sm:max-w-[400px] lg:max-w-[500px]">
-            Put your operation on Koron.
+            Put your operation on Choron.
           </h2>
           <Button variant="onNight" size="lg" href="/demo">
             Book a demo

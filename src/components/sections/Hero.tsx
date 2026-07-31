@@ -35,7 +35,7 @@ export function Hero() {
           </h1>
 
           <p className="max-w-[46ch] text-lead text-ink-muted">
-            Koron&apos;s agents work inside the TMS and inbox your team already uses — reading
+            Choron&apos;s agents work inside the TMS and inbox your team already uses — reading
             tenders, quoting lanes, running check calls, and clearing billing exceptions. Every
             action is logged and reversible, so ops keeps full control.
           </p>
